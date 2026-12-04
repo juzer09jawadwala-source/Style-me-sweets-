@@ -1,4 +1,4 @@
-﻿# 🍫 Style Me Sweets / Brownie Atelier
+# 🍫 Style Me Sweets / Brownie Atelier
 
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-18.3-blue?style=for-the-badge&logo=react)](https://react.dev/)
@@ -112,3 +112,37 @@ Product descriptions, swatches, and pricing are defined cleanly in **`lib/produc
 ## 📄 License
 
 © 2026 **Style Me Sweets / Brownie Atelier**. Handcrafted with pride.
+
+---
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `components/CartDrawer.tsx`
+- `components/FloatingActions.tsx`
+- `components/Footer.tsx`
+- `components/HeroSequence.tsx`
+- `components/MapEmbed.tsx`
+- `components/Marquee.tsx`
+- `components/Navbar.tsx`
+- `components/ProductCard.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./components/CartDrawer";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
